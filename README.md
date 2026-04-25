@@ -1,1 +1,0 @@
-# everyday-python-tools
