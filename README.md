@@ -33,7 +33,7 @@ This notebook includes the following real-world use cases:
 
 ## 🛠️ Tech Stack
 - Python  
-- Jupyter Notebook  
+- Visual Studio Code
 
 ---
 
@@ -43,12 +43,6 @@ This notebook includes the following real-world use cases:
 - Loops (`for`)  
 - Built-in functions (`sum`, `max`, `min`, `len`)  
 
----
-
-## 🚀 How to Run
-1. Clone the repository  
-2. Open the notebook in Jupyter Notebook or VS Code  
-3. Run all cells to see outputs  
 
 ---
 
